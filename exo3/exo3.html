@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <style>
+     body{
+        background-color: beige;
+    }
+.entete{
+    display: flex;
+justify-content: space-between;
+justify-content: flex-end;
+}
+.lignerect{
+     border: 2px solid rgba(42, 27, 21, 0.95);
+     width: 2000px;
+     height: 30px;
+     background-color: rgba(42, 27, 21, 0.95);
+     margin-bottom: 5px;
+}
+.petitcercle{
+    width: 30px;
+    height: 30px;
+    border: 2px solid beige;
+    border-radius: 50%;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    align-items: ;
+}
+.grandrect{
+    width: 800px;  
+    height: 300px;
+    border: 2px solid rgba(42, 27, 21, 0.95);
+    background-color:rgba(42, 27, 21, 0.95) ;
+     width: 80%;           
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKW6NWU2a4AwN8Rtb4dDGDkTJvr6EETuIp0A&s);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    
+
+   
+}
+
+
+.petitrect{
+    width: 50px;
+    height: 15px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+.debut{
+    display: flex;
+    justify-content: space-between;
+    justify-content: flex-end;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 10px;
+     width: 80%;
+     margin: 40px auto;
+}
+.rect4{
+    width:500px;
+    height: 100px;
+    border: 2px solid rgba(42, 27, 21, 0.95);
+
+}
+.petitrect{
+    width: 50px;
+    height: 15px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+.first{
+    
+    justify-content: space-between;
+    justify-content: flex-end;
+     display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+    gap: 20px;
+    width: 80%;
+    margin: 40px auto;
+
+}
+.rect6{
+    width:300px;
+    height: 200px;
+    border: 2px solid rgba(42, 27, 21, 0.95);
+     display: grid;
+  gap: 20px; 
+    height: 100px;
+    border: 2px solid rgba(42, 27, 21, 0.95);
+}
+
+
+.petitrect{
+    width: 50px;
+    height: 15px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+.enhaut{
+    display: flex;
+    justify-content: space-between;
+    justify-content: flex-end;
+}
+.cadre{
+    width: 1500px;
+    height: 600px;px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-top:  20px;
+}
+.petitrect{
+    width: 80px;
+    height: 60px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 50px;
+    display: block;
+
+}
+.petitrect1{
+    width: 500px;
+    height: 50px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 50px;
+    display: block;
+
+}
+.moyenrect{
+width: 1000px;
+    height: 33px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 50px;
+    display: block;
+
+
+}
+.moyenrect2{
+    width: 80px;
+    height: 20px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 50px;
+    display: block;
+    background-color:rgba(42, 27, 21, 0.95) ;
+}
+.platrect{
+    width: 1200px;
+    height: 20px;
+    border: 2px solid rgba(42, 27, 21, 0.95) ;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 50px;
+    display: block;
+    background-color: rgba(42, 27, 21, 0.95);
+
+}
+.rect6 img {
+    width: 100%;
+    height: 65%;
+    object-fit: cover;
+}
+.rect6 {
+    position: relative;       
+    height: 100px;
+    border: 2px solid rgba(42, 27, 21, 0.95);
+    overflow: hidden;
+}
+
+.rect6 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texte {
+    position: absolute;      
+    top: 10%;
+    left: 30%;
+    transform: translate(-50%, -50%); 
+    color: black;
+    font-weight: bold;
+    font-size: 20PX;
+}
+.donut{
+    position: absolute;       
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%, -50%); 
+    color: black;
+    font-weight: bold;
+    font-size: 13PX;
+}
+
+.ecris{
+    position: absolute;       
+    top: 8%;
+    left: 20%;
+    transform: translate(-50%, -50%); 
+    color: black;
+    font-weight: bold;
+    font-size: 15PX;
+}
+.lire{
+        position: absolute;       
+    top: 50%;
+    left: 40%; 
+    transform: translate(-50%, -50%); 
+    color: white;
+    font-weight: bold;
+    font-size: 13PX;
+}
+.cafe{
+    position: absolute;      
+    top: 10%;
+    left: 20%;
+    transform: translate(-50%, -50%); 
+    color: black;
+    font-weight: bold;
+    font-size: 20PX;
+}
+.sucre{
+            position: absolute;       
+    top: 50%;
+    left: 40%; 
+    transform: translate(-50%, -50%); 
+    color: black;
+    font-weight: bold;
+    font-size: 15PX;
+}
+.lait{
+    position: absolute;       
+    top: 10%;
+    left: 20%;
+    transform: translate(-50%, -50%); 
+    color: black;
+    font-weight: bold;
+    font-size: 20PX;
+}
+.madd{
+       position: absolute;       
+    top: 50%;
+    left: 40%; 
+    transform: translate(-50%, -50%); 
+    color: white;
+    font-weight: bold;
+    font-size: 15PX;
+}
+.detente{
+    position: absolute;       
+    top: 10%;
+    left: 20%;
+    transform: translate(-50%, -50%); 
+    color: white;
+    font-weight: bold;
+    font-size: 20PX;
+}
+.repos{
+    position: absolute;       
+    top: 50%;
+    left: 40%; 
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+    font-size: 15PX;
+}
+.moment{
+        position: absolute;       
+    top: 0%;
+    left: 25%;
+    transform: translate(-50%, -50%); 
+    color: white;
+    font-weight: bold;
+    font-size: 20PX;
+}
+.endroit{
+    position: absolute;       
+    top: 50%;
+    left: 40%; 
+    transform: translate(-50%, -50%)
+    color: white;
+    font-weight: bold;
+    font-size: 15PX;
+}
+.bienvenue{
+    position: absolute;
+    top: 10%;
+    left: 40%;
+    color: white;
+    font-size: 30px;
+}
+.jour{
+    position: absolute;       
+    top: 25%;
+    left: 53%; 
+    transform: translate(-50%, -50%); 
+    color: white;
+    font-weight: bold;
+    font-size: 17PX;
+}
+
+    
+.rect6 {
+    position: relative;
+    height: 100px;
+    overflow: hidden;
+}
+
+
+.texte {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-size: 20px;
+}
+
+
+.container-bouton{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    position: absolute;
+   top: 30%;
+    left: 45%;
+}
+.btn-decouvrir{
+    background-color: beige;
+    color:rgba(42, 27, 21, 0.95)  ;
+    
+   
+}
+.propos{
+    color:rgba(42, 27, 21, 0.95)  ;
+    font-size: 20px;
+    font-weight: bold;  
+}
+.histoire{
+    color:rgba(42, 27, 21, 0.95)  ;
+    font-size: 20px;
+    font-weight: bold;
+}
+.produits{
+color:rgba(42, 27, 21, 0.95)  ;
+    font-size: 20px;
+    font-weight: bold;
+}
+.ambiances{
+     color:rgba(42, 27, 21, 0.95)  ;
+    font-size: 20px;
+    font-weight: bold;
+}
+.promesses{
+    color:rgba(42, 27, 21, 0.95)  ;
+    font-size: 20px;
+    font-weight: bold;  
+}
+.galerie{
+    color:rgba(42, 27, 21, 0.95)  ;
+    font-size: 20px;
+    font-weight: bold;  
+}
+.news{
+     color:rgba(42, 27, 21, 0.95)  ;
+    font-size: 25px;
+    font-weight: bold;  
+
+}
+.nom{
+     color:rgba(42, 27, 21, 0.95)  ;
+    position: absolute;
+    
+   
+}
+.btn-envoyer{
+     background-color:rgba(42, 27, 21, 0.95) ;
+    color: beige  ;
+    
+}
+.droits{
+     background-color:rgba(42, 27, 21, 0.95) ;
+    color: beige  ;
+    position: relative;
+   text-align: center;
+}
+.CD{
+    background-color:rgba(42, 27, 21, 0.95) ;
+    color: beige  ;
+    position: relative;
+    display: flex;
+   align-items: center;
+}
+</style>
+<body>
+    <div class="entete">
+        <div class="lignerect">
+             <div class="petitcercle"><p class="CD">CD</p></div>
+             
+        </div>
+
+    </div>
+        <div class="grandrect">  
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKW6NWU2a4AwN8Rtb4dDGDkTJvr6EETuIp0A&s" alt=""> <p class="bienvenue"> Bienvenue au Café Delice</p> <p class="jour"> Un espace chaleureux où saveurs,détente et convivialité <br>se rencontrent chaque jour.</p></div></p>
+            <div class="container-bouton">
+                <a href="#menu" class="btn-decouvrir">Découvrir</a>
+            </div>
+        </div>
+        <div class="petitrect"> <p class="propos">À propos</p></div>
+
+  <div class="debut">       
+      <div class="rect4"> <p class="histoire"> Notre histoire</p> <p class="notre">Cafe delice est née d'une paasion pour le cafe artisanal,la pâtisserie <br>maison et les moments partagés entre amis ou en famille.</p></div>
+     <div class="rect4"> <p class="produits">Nos produits</p> <p class="selects">Nous selectionnons des ingredients frais et locaux pour vous offrir des <br>boissons gourmandes,des brunchs savoureux et des desserts raffinées.</p></div>
+     <div class="rect4"><p class="ambiances"> Notre ambiance</p> <p class="nos">un deco moderne,doux et acceuillant pour travailler,discuter ou tout <br>simplement profiter d'un instant de calme autour d'un bon café.</p></div>
+     <div class="rect4"><p class="promesses"> Notre promesse</p> <p class="pro">offrir à chaque visite une expérience unique,avec un service attentionnée <br>et des saveurs qui donnent envie de revenir.</p></div>
+  </div>
+
+     <div class="petitrect"> <p class="galerie"> Galerie</p></div>
+
+ </div><div class="first">       
+      <div class="rect6"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT81XlBF3QZB7yWpPoZJhj8rlAeiOWq99fzA&s" alt=""> <p class="texte">Desert maison.
+      </p> <p class="donut">Des douceurs préparés chaque jour</p></div>
+     <div class="rect6"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5lgr_5LB_m3tOGMncLS2U_85Q0AzURRw94g&s" alt=""> <p class="ecris"> Brunch du matin </p> <p class="lire">fraicheur et gourmandise à partagés</p></div>
+     <div class="rect6"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSevCZca34FSKE9AmbyGNtvssayL51jp_4crg&s" alt=""> <p class="cafe">Café signature</p> <p class="sucre">Un melange intense et parfumé</p></div>
+     <div class="rect6"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVaqMe8HYlJ1xZKmLHsFuU-EuGBaQX7nQdqA&s" alt=""> <p class="lait"> Saveur locale.</p> <p class="madd">Des produits choisis avec soins.</p></div>
+     <div class="rect6"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntVVdGa3hjolUt2RBMaRKkGJFVvOpDIcW0w&s" alt=""> <p class="detente"> Coins detente.</p> <p class="repos">Un espace confortable et apaisant</p></div>
+     <div class="rect6"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ34C_S3N_FhapaedPmhn3Afh6ag22mO3jS-Q&s" alt=""> <p class="moment">Moment précieux</p> <p class="endroit">Des instants simples,autour d'un café</p></div>
+
+
+ </div>
+
+
+      
+
+      <div class="enhaut">
+        <div class="cadre">
+            <div class="petitrect"> <p class="news"></p>Newsletter</div>
+          <div class="petitrect1"><p class="inscription">Inscrivez-vous pour recevoir nos nouveautés,nos événements et nos offres spéciales</p></div>
+           <div class="moyenrect"><p class="nom">Votre nom</p></div>
+          <div class="moyenrect"> <p class="mail">Votre adresse email</p></div>
+           <div class="moyenrect"><p class="ou">Votre message ou centre d'intérêt</p></div>
+            <div class="moyenrect2"> <a href="#menu" class="btn-envoyer">Envoyer</a></div>
+        </div>
+      </div>
+      <div class="platrect"> <p class="droits">2025 café délice-Tous droits réservés </p></div>
+   </style> 
+</body>
+</html>
